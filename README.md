@@ -1,5 +1,9 @@
 # SAM Cropper
 
+<p align="center">
+  <img src="./media/demo.gif" alt="SAM Cropper demo" width="800">
+</p>
+
 An interactive desktop tool (PySide6) for cutting objects out of photos using
 Ultralytics **SAM 2**. Click on an object, refine the selection with positive and
 negative anchors, and export a transparent PNG cropped to exactly that object.
